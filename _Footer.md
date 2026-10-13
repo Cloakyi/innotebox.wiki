@@ -1,0 +1,2 @@
+[InNoteBox](https://github.com/Cloakyi/innotebox) · [Webseite](https://innotebox.de) · [Releases](https://github.com/Cloakyi/innotebox/releases) · [Datenschutz](https://innotebox.de/datenschutz) · [Impressum](https://innotebox.de/impressum)<br>
+<sub>Eine App von [Cloaki](https://cloaki.de). Die Symbole sind Material Symbols von Google (Apache 2.0), die Schrift ist Google Sans Flex (SIL Open Font License).</sub>
