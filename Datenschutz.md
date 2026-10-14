@@ -16,6 +16,10 @@ InNoteBox ist so gebaut, dass möglichst wenig das Handy verlässt. Hier steht d
 | [Übersetzen über ML Kit](Übersetzen) | Lädt einmal je Sprache ein Paket von Google. Nur nach deiner Zustimmung. |
 | [Erinnerungen im Kalender](Erinnerungen-und-Kalender) | Termine im Kalender deines Handys. Ist das ein Google-Kalender, bringt Android sie dorthin. |
 
+## Was verschlüsselt ist
+
+**Derzeit nichts durch die App selbst.** Datenbank, Bilder und Aufnahmen liegen im privaten Speicher der App, an den andere Apps nicht herankommen; ist dein Handy verschlüsselt, was bei Android ab Version 10 Standard ist, sind sie es dadurch auch. Die Sicherungsdatei `.notesbak` und die Dateien in Google Drive sind lesbares JSON. Die [Sperre](Sperre-und-Aufnahmeschutz) schützt die Oberfläche, nicht die Dateien. Eine Verschlüsselung ist geplant.
+
 ## Was die App nicht tut
 
 - Sie sucht nicht nach Updates und lädt keine Programmteile nach.

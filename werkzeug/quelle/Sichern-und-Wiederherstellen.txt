@@ -1,5 +1,8 @@
 Eine Sicherung ist **eine einzige Datei** mit allem: Notizen, Listen, Bilder, Aufnahmen, Transkripte, Ordner und Tags. Die Einstellungen der App gehören nicht dazu. Sie endet auf `.notesbak`, ist ein normales ZIP und lässt sich am PC öffnen. Du hast sie selbst in der Hand.
 
+> [!WARNING]
+> Die Sicherungsdatei ist **nicht verschlüsselt**. Wer sie hat, kann alle Notizen darin lesen. Bewahre sie auf wie ein offenes Notizbuch.
+
 ## Sichern
 
 1. **Einstellungen, Sichern und Wiederherstellen**.
