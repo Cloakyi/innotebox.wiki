@@ -40,5 +40,4 @@ Text, Links und Bilder lassen sich aus jeder App mit InNoteBox teilen. Daraus wi
 - **Übersetzen**: siehe [Übersetzen](Übersetzen).
 - **Jetzt sichern**: lädt die Notiz sofort in dein Drive, wenn der Abgleich verbunden ist.
 - **Nicht mehr synchronisieren**: Die Notiz bleibt nur auf diesem Handy, siehe [Abgleich](Abgleich-über-Google-Drive).
-- **Nicht im Kalender zeigen**: bei Notizen mit Erinnerung, siehe [Erinnerungen und Kalender](Erinnerungen-und-Kalender).
 - **In den Papierkorb**: siehe [Papierkorb](Papierkorb).

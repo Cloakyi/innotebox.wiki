@@ -43,7 +43,7 @@ SEITEN = [
     ("Suchen", "Suchen", "Volltextsuche über alles, mit Filtern, die sich kombinieren lassen.", "search", "#039BE5"),
     ("Ordnermodus", "Ordnermodus", "Ordner statt Stufen, mit eigenem Archiv. Jederzeit umschaltbar.", "folder", "#F6BF26"),
     ("Papierkorb", "Papierkorb", "Wegwerfen, zurückholen und endgültig löschen.", "delete", "#D50000"),
-    ("Erinnerungen-und-Kalender", "Erinnerungen und Kalender", "Erinnerungen auf die Minute, auf Wunsch im Kalender des Handys.", "notifications", "#F4511E"),
+    ("Erinnerungen-und-Kalender", "Erinnerungen und Kalender", "Erinnerungen auf die Minute und ein eigener Kalender.", "notifications", "#F4511E"),
     ("Abgleich-über-Google-Drive", "Abgleich über Google Drive", "Mehrere Geräte, ein Ordner in deinem eigenen Drive.", "cloud_sync", "#3F51B5"),
     ("Sichern-und-Wiederherstellen", "Sichern und Wiederherstellen", "Eine Datei mit allem, die du selbst in der Hand hast.", "backup", "#00897B"),
     ("Sperre-und-Aufnahmeschutz", "Sperre und Aufnahmeschutz", "Fingerabdruck, Gesicht oder PIN, und keine Bildschirmfotos.", "lock", "#616161"),

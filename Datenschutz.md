@@ -14,7 +14,7 @@ InNoteBox ist so gebaut, dass möglichst wenig das Handy verlässt. Hier steht d
 | [KI auf dem Gerät](KI-auf-dem-Gerät) | Rechnet auf dem Handy. ML Kit schickt Google Kennzahlen über die Nutzung, **nie Inhalte**. Nur nach deiner Zustimmung. |
 | [Sprachnotizen umwandeln](Sprachnotizen) | Die Spracherkennung von Android auf dem Handy. Die Aufnahme verlässt das Gerät nicht. |
 | [Übersetzen über ML Kit](Übersetzen) | Lädt einmal je Sprache ein Paket von Google. Nur nach deiner Zustimmung. |
-| [Erinnerungen im Kalender](Erinnerungen-und-Kalender) | Termine im Kalender deines Handys. Ist das ein Google-Kalender, bringt Android sie dorthin. |
+| [Kalender](Erinnerungen-und-Kalender) | Termine liegen auf dem Handy und gehen mit dem Abgleich in dein Drive. Mit dem Kalender des Handys oder einem anderen Kalenderdienst verbindet sich die App nicht. |
 
 ## Was verschlüsselt ist
 

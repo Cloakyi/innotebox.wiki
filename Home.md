@@ -25,7 +25,7 @@
 
 <a href="Ordnermodus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-ordnermodus-dunkel.svg"><img src="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-ordnermodus-hell.svg" width="49%" alt="Ordnermodus: Ordner statt Stufen, mit eigenem Archiv. Jederzeit umschaltbar."></picture></a> <a href="Papierkorb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-papierkorb-dunkel.svg"><img src="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-papierkorb-hell.svg" width="49%" alt="Papierkorb: Wegwerfen, zurückholen und endgültig löschen."></picture></a>
 
-<a href="Erinnerungen-und-Kalender"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-erinnerungen-und-kalender-dunkel.svg"><img src="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-erinnerungen-und-kalender-hell.svg" width="49%" alt="Erinnerungen und Kalender: Erinnerungen auf die Minute, auf Wunsch im Kalender des Handys."></picture></a>
+<a href="Erinnerungen-und-Kalender"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-erinnerungen-und-kalender-dunkel.svg"><img src="https://raw.githubusercontent.com/wiki/Cloakyi/innotebox/bilder/karte-erinnerungen-und-kalender-hell.svg" width="49%" alt="Erinnerungen und Kalender: Erinnerungen auf die Minute und ein eigener Kalender."></picture></a>
 
 
 ## Daten und Sicherheit
