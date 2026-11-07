@@ -46,7 +46,7 @@ Die App sucht nicht selbst nach Updates. Neue Fassungen erscheinen unter [Releas
 GitHub bescheinigt bei jeder Fassung, dass die APK genau aus diesem Quelltext gebaut wurde. Mit der [Befehlszeile von GitHub](https://cli.github.com) prüfst du das selbst:
 
 ```bash
-gh attestation verify InNoteBox-Alpha-12.1.apk --repo Cloakyi/innotebox
+gh attestation verify InNoteBox-Alpha-13.apk --repo Cloakyi/innotebox
 ```
 
 Am Ende steht `Verification succeeded!`. Außerdem steht bei jedem Release die SHA-256-Prüfsumme der Datei. Der Signaturschlüssel hat diesen Fingerabdruck (SHA-256):
